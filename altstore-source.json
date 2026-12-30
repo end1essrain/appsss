@@ -26,7 +26,7 @@
           "buildVersion": "42",
           "date": "2026-12-30T23:08:09Z",
           "localizedDescription": "APPDL 2.0.6（build 42）未签名包。",
-          "downloadURL": "https://github.com/end1essrain/appsss/releases/download/v2.0.6/APPDL-2.0.6-unsigned.ipa",
+          "downloadURL": "https://ghproxy.net/https://github.com/end1essrain/appsss/releases/download/v2.0.6/APPDL-2.0.6-unsigned.ipa",
           "size": 75851299,
           "minOSVersion": "16.0"
         }
@@ -40,7 +40,7 @@
       "version": "2.0.6",
       "versionDate": "2026-12-30T23:08:09Z",
       "versionDescription": "APPDL 2.0.6（build 42）未签名包。",
-      "downloadURL": "https://github.com/end1essrain/appsss/releases/download/v2.0.6/APPDL-2.0.6-unsigned.ipa",
+      "downloadURL": "https://ghproxy.net/https://github.com/end1essrain/appsss/releases/download/v2.0.6/APPDL-2.0.6-unsigned.ipa",
       "size": 75851299
     }
   ],
